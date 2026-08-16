@@ -11,5 +11,6 @@ int main() {
 
     // TODO: Initialize Login auth = Login(); auth.authenticate("admin", "pass123");
     // TODO: Profile p("student@college.edu", "Computer Science"); p.displayProfile();
+    // TODO: Dashboard d; d.addGrade(8.5);d.addGrade(9.0); std::cout << d.calculateCGPA();
     return 0;
 }
