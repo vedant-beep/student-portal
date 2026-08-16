@@ -8,7 +8,7 @@
 int main() {
     std::cout << "--- Welcome to Student Portal ---\n";
     Student s1("Alice", 101);
-    s1.displayDetails();
+    s1.displayDetails //<- missing parentheses and semicolon compilation error 
 
     // TODO: Initialize Login auth = Login(); auth.authenticate("admin", "pass123");
     // TODO: Profile p("student@college.edu", "Computer Science"); p.displayProfile();
