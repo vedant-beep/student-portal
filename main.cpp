@@ -6,5 +6,7 @@ int main() {
     std::cout << "--- Welcome to Student Portal ---\n";
     Student s1("Alice", 101);
     s1.displayDetails();
+
+    // TODO: Initialize Login auth = Login(); auth.authenticate("admin", "pass123");
     return 0;
 }
