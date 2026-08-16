@@ -9,5 +9,6 @@ int main() {
     s1.displayDetails();
 
     // TODO: Initialize Login auth = Login(); auth.authenticate("admin", "pass123");
+    // TODO: Profile p("student@college.edu", "Computer Science"); p.displayProfile();
     return 0;
 }
