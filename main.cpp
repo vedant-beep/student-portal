@@ -14,5 +14,6 @@ int main() {
     // TODO: Profile p("student@college.edu", "Computer Science"); p.displayProfile();
     // TODO: Dashboard d; d.addGrade(8.5);d.addGrade(9.0); std::cout << d.calculateCGPA();
     // TODO: Settings s; s.toggleDarkMode();
+    // WIP: Need to connect PostgreSQL database
     return 0;
 }
