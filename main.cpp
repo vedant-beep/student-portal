@@ -1,3 +1,4 @@
+#define VERSION "2.0"
 #include <iostream>
 #include "Student.h"
 #include "Login.h"
