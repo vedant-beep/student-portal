@@ -1,3 +1,4 @@
+// Docs: Profile holds immutable student metadata
 #include "Profile.h"
 #include <iostream>
 
