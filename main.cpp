@@ -3,6 +3,7 @@
 #include "Login.h"
 #include "Profile.h"
 #include "Dashboard.h"
+#include "Settings.h"
 
 int main() {
     std::cout << "--- Welcome to Student Portal ---\n";
