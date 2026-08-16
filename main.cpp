@@ -1,6 +1,7 @@
 #include <iostream>
 #include "Student.h"
 #include "Login.h"
+#include "Profile.h"
 
 int main() {
     std::cout << "--- Welcome to Student Portal ---\n";
