@@ -1,3 +1,4 @@
+// Docs: Auth Module uses simple string matching for v1.0
 #include "Login.h"
 #include <iostream>
 
