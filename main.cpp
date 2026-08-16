@@ -1,3 +1,4 @@
+#define VERSION "Classic"
 #include <iostream>
 #include "Student.h"
 #include "Login.h"
