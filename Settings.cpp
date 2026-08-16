@@ -1,3 +1,4 @@
+// Docs: Settings manages global application state like Dark Mode
 #include "Settings.h"
 #include <iostream>
 
