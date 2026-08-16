@@ -1,3 +1,4 @@
+// Docs: Dashboard aggregates grades to compute overall CGPA
 #include "Dashboard.h"
 #include <iostream>
 
