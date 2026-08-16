@@ -2,6 +2,7 @@
 #include "Student.h"
 #include "Login.h"
 #include "Profile.h"
+#include "Dashboard.h"
 
 int main() {
     std::cout << "--- Welcome to Student Portal ---\n";
